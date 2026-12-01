@@ -1,0 +1,1102 @@
+:root {
+  --midnight: #300030;
+  --plum: #480048;
+  --berry: #601848;
+  --coral: #c04848;
+  --sunset: #f07241;
+  --rose: #f5ebf0;
+  --warm: #fcf8f5;
+  --ink: #300030;
+  --muted: #695d66;
+  --line: #e8dfe5;
+}
+body {
+  background: var(--warm);
+}
+.brand {
+  color: var(--midnight);
+}
+.head {
+  background: var(--warm);
+}
+.btn.primary,
+.jbtn.primary,
+.takeoff {
+  background: var(--midnight);
+  color: #fff;
+}
+.btn.primary:hover,
+.jbtn.primary:hover,
+.takeoff:hover {
+  background: var(--berry);
+}
+.headerin {
+  min-height: 74px;
+}
+.headRight .btn {
+  border-radius: 999px;
+}
+.head nav a {
+  font-weight: 550;
+}
+.overline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--berry);
+  font-weight: 700;
+  font-size: 0.76rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.overline i {
+  width: 24px;
+  height: 2px;
+  background: var(--coral);
+}
+.welcome {
+  display: grid;
+  grid-template-columns: 0.84fr 1.16fr;
+  align-items: center;
+  min-height: clamp(460px, 44vw, 660px);
+  gap: 3%;
+  padding-block: 22px 35px;
+}
+.welcomeText {
+  padding-left: 2%;
+}
+.welcomeText h1 {
+  font-size: clamp(4.2rem, 7.9vw, 8rem);
+  line-height: 0.91;
+  margin: 21px 0 22px;
+  letter-spacing: -0.085em;
+  font-family: Manrope, sans-serif;
+  font-weight: 800;
+}
+.welcomeText em {
+  color: var(--berry);
+  font-style: normal;
+}
+.welcomeText > p {
+  font-size: clamp(1rem, 1.65vw, 1.28rem);
+  max-width: 35ch;
+}
+.takeoff {
+  border-radius: 50px;
+  color: white;
+  margin-top: 28px;
+  padding: 15px 22px;
+  font-size: 1rem;
+}
+.welcomeText #resumeLink {
+  margin-top: 14px;
+}
+.worldStage {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+}
+.welcome .worldStage {
+  height: clamp(400px, 42vw, 620px);
+}
+.worldHalo {
+  position: absolute;
+  inset: 6% 0 4%;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at 49% 53%,
+    #ead7e4 0%,
+    #f0dde2 43%,
+    #f7eced80 61%,
+    #fcf8f500 72%
+  );
+  z-index: -1;
+}
+.worldStage:after {
+  content: '';
+  position: absolute;
+  left: 28%;
+  right: 24%;
+  bottom: 10%;
+  height: 4%;
+  border-radius: 50%;
+  filter: blur(12px);
+  background: #77516a55;
+  z-index: -1;
+}
+.globe {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+.globe canvas,
+.globeRender {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.globe [hidden] {
+  display: none !important;
+}
+.globe > canvas,
+.globeRender canvas {
+  cursor: grab;
+  touch-action: none;
+}
+.globe canvas:active {
+  cursor: grabbing;
+}
+.globeControls {
+  position: absolute;
+  right: 5px;
+  bottom: 16px;
+  display: flex;
+  gap: 5px;
+}
+.globeControls button,
+.round {
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: var(--midnight);
+  font-size: 1.15rem;
+}
+.worldCaption {
+  position: absolute;
+  bottom: 20px;
+  left: 18px;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+.worldFlight {
+  position: absolute;
+  top: 8%;
+  right: 10%;
+  width: clamp(52px, 8vw, 104px);
+  filter: drop-shadow(1px 8px 7px #4c23442a);
+  pointer-events: none;
+  transform: rotate(-10deg);
+  animation: arriveFlight 1s ease-out both;
+}
+.inspire {
+  padding: 40px 0 58px;
+  border-top: 1px solid var(--line);
+  background: #fffaf8;
+}
+.inspire .tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 17px;
+  color: #fff;
+}
+.inspire .tile > img {
+  display: block;
+  width: 100%;
+  height: clamp(185px, 17vw, 270px);
+  border-radius: 0;
+  transition: transform 0.3s;
+}
+.inspire .tile:hover > img {
+  transform: scale(1.03);
+}
+.inspire .tile:after {
+  content: '';
+  position: absolute;
+  inset: 40% 0 0;
+  background: linear-gradient(transparent, #210824bb);
+}
+.inspire .tile span,
+.inspire .tile h3 {
+  position: absolute;
+  left: 20px;
+  bottom: 46px;
+  color: white;
+  z-index: 1;
+}
+.inspire .tile h3 {
+  bottom: 15px;
+  font-size: 1.6rem;
+}
+.jwrap {
+  width: min(1150px, 92%);
+  margin: 0 auto;
+  padding: 24px 0 40px;
+}
+.chapterNav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  gap: 6px;
+  padding: 0 0 20px;
+}
+.jbtn {
+  border: 0;
+  font:
+    600 0.94rem/1.35 Inter,
+    sans-serif;
+  color: var(--midnight);
+  border-radius: 10px;
+  padding: 11px 16px;
+  min-height: 44px;
+  background: transparent;
+  cursor: pointer;
+}
+.jbtn:disabled {
+  opacity: 0.43;
+  cursor: default;
+}
+.jbtn.soft,
+.jbtn.chip,
+.jbtn.interest {
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.jbtn:hover:not(:disabled) {
+  border-color: var(--berry);
+}
+.jbtn.primary {
+  border-radius: 24px;
+  padding-inline: 23px;
+}
+.jbtn.chapter {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px;
+  font-size: 0.84rem;
+}
+.chapter b,
+.stopNum {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  background: var(--rose);
+  font-weight: 650;
+}
+.chapter.current b {
+  background: var(--midnight);
+  color: white;
+}
+.chapter.current span {
+  color: var(--midnight);
+  text-decoration: underline;
+  text-decoration-color: var(--sunset);
+  text-underline-offset: 5px;
+}
+.chapterBody {
+  padding: clamp(23px, 3.4vw, 48px) 0 15px;
+  min-height: 360px;
+  animation: chapterIn 0.24s ease-out;
+}
+.jheading {
+  margin-bottom: 22px;
+  max-width: 850px;
+}
+.jheading h1 {
+  font-size: clamp(2rem, 4.2vw, 3.8rem);
+  letter-spacing: -0.065em;
+  line-height: 1.05;
+}
+.jheading p {
+  margin-top: 12px;
+  font-size: 1.03rem;
+}
+.subcount {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--berry);
+  font-size: 0.84rem;
+  font-weight: 650;
+}
+.destinationGrid {
+  display: grid;
+  grid-template-columns: 1.04fr 0.96fr;
+  gap: 30px;
+}
+.destinationGrid .worldStage {
+  min-height: 335px;
+  max-height: 440px;
+}
+.placePanel,
+.calendar,
+.dateSummary,
+.partyPanel,
+.stayPanel,
+.saveMini,
+.reviewGroup,
+.dayBlock {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+}
+.placePanel {
+  align-self: start;
+}
+.searchLabel,
+.jfield,
+.legMode {
+  display: grid;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+.searchLabel input,
+.jfield input,
+.legMode select {
+  border: 1px solid #c7b9c3;
+  border-radius: 9px;
+  padding: 11px;
+  background: var(--warm);
+  color: var(--midnight);
+  width: 100%;
+  font: inherit;
+}
+.searchResults {
+  max-height: 260px;
+  overflow-y: auto;
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+.searchItem {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 8px;
+  min-width: 0;
+  padding: 8px;
+  font-size: 1.2rem;
+}
+.searchItem:hover {
+  background: var(--rose);
+}
+.searchItem b,
+.searchItem small,
+.choice b,
+.choice small,
+.cityStop strong,
+.cityStop small,
+.saveMini small,
+.reviewRow small,
+.dayBlock summary small,
+.dayLine small {
+  display: block;
+}
+.searchItem b {
+  font-size: 0.88rem;
+}
+.searchItem small,
+.cityStop small,
+.reviewRow small,
+.dayBlock small,
+.dayLine small,
+.choice small {
+  font-size: 0.81rem;
+  color: var(--muted);
+  font-weight: 450;
+}
+.cityConfirm {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 15px;
+}
+.cityConfirm > img {
+  width: 95px;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 11px;
+}
+.cityConfirm h2 {
+  font-size: 1.7rem;
+  margin: 3px 0 9px;
+}
+.chapterFoot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+.draftSettings {
+  margin: 12px 0;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.draftSettings label {
+  display: block;
+  margin-top: 8px;
+}
+.draftSettings button {
+  font-size: 0.83rem;
+}
+.draftSettings summary {
+  width: max-content;
+}
+.choiceGrid,
+.interestGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+}
+.choice {
+  position: relative;
+  text-align: left;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--midnight);
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.choice b {
+  font-size: 1.04rem;
+}
+.choice small {
+  margin-top: 5px;
+}
+.choice.chosen,
+.interest.chosen,
+.chip.chosen {
+  background: #f9edf2;
+  border: 2px solid var(--berry);
+}
+.choice i,
+.interest i {
+  position: absolute;
+  top: 8px;
+  right: 9px;
+  color: var(--berry);
+  font-style: normal;
+  font-weight: 800;
+}
+.clay {
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 3px #30003014);
+}
+.chosen .clay {
+  animation: clayIn 0.24s ease-out;
+}
+.jRoute,
+.partyPanel,
+.stayPanel {
+  max-width: 680px;
+  margin-top: 20px;
+}
+.cityStop,
+.stepper,
+.reviewRow,
+.saveMini,
+.inlineControls,
+.chipSet,
+.previewActions,
+.decisionBar,
+.monthHead,
+.gestureKey {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.cityStop,
+.reviewRow {
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+}
+.cityStop[draggable='true'] {
+  cursor: grab;
+}
+.stopNum {
+  background: var(--midnight);
+  color: white;
+  flex-shrink: 0;
+}
+.inlineControls,
+.reviewRow > div:last-child {
+  margin-left: auto;
+}
+.jbtn.round {
+  padding: 0;
+  min-height: 36px;
+  width: 36px;
+  height: 36px;
+}
+.legMode {
+  grid-template-columns: auto minmax(140px, 220px);
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.82rem;
+  justify-content: start;
+  margin: 8px 0;
+}
+.dateLayout {
+  display: grid;
+  grid-template-columns: minmax(300px, 440px) 1fr;
+  gap: 16px;
+}
+.monthHead {
+  justify-content: space-between;
+  text-transform: capitalize;
+  margin-bottom: 12px;
+}
+.dates {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+  text-align: center;
+}
+.dates small {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.jbtn.date {
+  min-height: 38px;
+  padding: 4px;
+  border-radius: 8px;
+}
+.date.edge {
+  background: var(--midnight);
+  color: #fff;
+}
+.date.within {
+  background: var(--rose);
+}
+.dateSummary h2 {
+  font-size: 1.7rem;
+  margin: 12px 0;
+}
+.chipSet,
+.previewActions {
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.jbtn.chip {
+  border-radius: 20px;
+  padding: 7px 12px;
+  min-height: 37px;
+  font-size: 0.85rem;
+}
+.stepper {
+  padding: 10px 0;
+}
+.stepper > div {
+  flex: 1;
+}
+.stepper strong {
+  min-width: 23px;
+  text-align: center;
+}
+.interestGrid {
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+.jbtn.interest {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-align: left;
+  padding: 10px;
+  font-size: 0.83rem;
+  border-radius: 13px;
+}
+.jfield {
+  margin-top: 16px;
+  max-width: 390px;
+}
+.discoverIntro {
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+.discoverIntro > .clay {
+  margin: auto;
+}
+.gestureKey {
+  justify-content: center;
+  gap: 32px;
+  margin: 20px 0;
+  color: var(--berry);
+  font-weight: 650;
+}
+.deckWrap {
+  max-width: 500px;
+  margin: auto;
+}
+.experienceCard {
+  position: relative;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  touch-action: pan-y;
+  box-shadow: 0 8px 28px #3c123110;
+  transition: transform 0.1s;
+}
+.experienceCard[data-direction]:after {
+  content: attr(data-direction);
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  background: var(--midnight);
+  color: white;
+  border-radius: 20px;
+  padding: 8px 12px;
+}
+.experiencePhoto {
+  height: clamp(160px, 24vh, 290px);
+  background: var(--rose);
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.experiencePhoto > img:not(.clay) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.experiencePhoto small {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: #300030cf;
+  color: white;
+  padding: 3px 9px;
+  border-radius: 12px;
+  font-size: 0.72rem;
+}
+.experienceCopy {
+  padding: 17px;
+}
+.experienceCopy h2 {
+  font-size: 1.6rem;
+  margin: 5px 0 8px;
+}
+.experienceCopy > small,
+.detailSheet dd,
+.stayPanel small {
+  color: var(--muted);
+}
+.decisionBar {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.jbtn.decision {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  font-size: 1.1rem;
+}
+.decision span {
+  font-size: 0.83rem;
+}
+.jbtn.like {
+  background: var(--berry);
+  color: white;
+}
+.deckWrap > .tools {
+  justify-content: center;
+}
+.reviewGroup,
+.dayBlock {
+  margin: 11px 0;
+}
+.reviewGroup summary,
+.dayBlock summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.reviewRow {
+  justify-content: space-between;
+}
+.saveMini {
+  margin: 16px 0;
+}
+.saveMini > img {
+  width: 80px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+.previewCover {
+  display: grid;
+  grid-template-columns: minmax(140px, 33%) 1fr;
+  align-items: center;
+  gap: 24px;
+  background: var(--rose);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.previewCover > img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.previewCover > div {
+  padding: 18px;
+}
+.previewCover h2 {
+  margin: 7px 0;
+}
+.previewActions {
+  margin-bottom: 20px;
+}
+.dayBlock summary {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+.dayTag {
+  background: var(--rose);
+  border-radius: 7px;
+  padding: 6px 9px;
+  font-size: 0.85rem;
+}
+.dayLine {
+  display: flex;
+  gap: 16px;
+  padding: 11px 0 11px 13px;
+  margin-left: 12px;
+  border-left: 2px solid var(--line);
+}
+.dayLine time {
+  color: var(--berry);
+  font-weight: 650;
+}
+.dayBlock p,
+.transferHint {
+  margin: 12px 0;
+}
+.jwrap #jstatus:not(:empty) {
+  background: #f8e1da;
+  color: #69262d;
+  padding: 12px 14px;
+  border-radius: 8px;
+}
+.journeyTripHero {
+  position: relative;
+  isolation: isolate;
+  border-radius: 18px;
+  overflow: hidden;
+  padding: 30px 25px;
+  background: var(--plum);
+  margin-bottom: 18px;
+  color: white;
+}
+.journeyTripHero img {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 65%;
+  object-fit: cover;
+  z-index: -2;
+}
+.journeyTripHero:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, var(--plum) 20%, #480048bc 58%, #48004800);
+  z-index: -1;
+}
+.journeyTripHero h1 {
+  font-size: clamp(2rem, 4.5vw, 3.7rem);
+  max-width: 18ch;
+}
+.journeyTripHero p {
+  color: #fff4fa;
+  margin-top: 9px;
+}
+.tripWelcome {
+  color: var(--berry);
+  font-weight: 650;
+  margin-bottom: 6px;
+}
+.side svg,
+.mobileBar svg {
+  display: block;
+}
+.detailSheet dt {
+  font-weight: 650;
+}
+.detailSheet dd {
+  margin: 0 0 10px;
+}
+@keyframes chapterIn {
+  from {
+    transform: translateY(6px);
+    opacity: 0.7;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes clayIn {
+  50% {
+    transform: translateY(-3px) rotate(-4deg);
+  }
+}
+@keyframes arriveFlight {
+  from {
+    transform: translate(-16px, 10px) rotate(-18deg);
+  }
+  to {
+    transform: rotate(-10deg);
+  }
+}
+@media (max-width: 760px) {
+  .welcome {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-top: 29px;
+    padding-bottom: 10px;
+  }
+  .welcomeText {
+    padding: 0;
+  }
+  .welcomeText h1 {
+    font-size: clamp(3.8rem, 14vw, 5.4rem);
+    margin: 12px 0;
+  }
+  .welcomeText h1 br {
+    display: none;
+  }
+  .welcomeText h1 em:before {
+    content: ' ';
+  }
+  .welcomeText > p {
+    max-width: 40ch;
+  }
+  .welcome .worldStage {
+    height: clamp(290px, 74vw, 390px);
+  }
+  .takeoff {
+    margin-top: 15px;
+  }
+  .worldCaption {
+    bottom: 7px;
+    font-size: 0.76rem;
+  }
+  .globeControls {
+    bottom: 4px;
+  }
+  .welcomeText #resumeLink {
+    margin: 5px 0;
+  }
+  .inspire {
+    padding: 26px 0;
+  }
+  .inspire .tiles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .inspire .tile h3 {
+    font-size: 1.08rem;
+    left: 9px;
+    bottom: 10px;
+  }
+  .inspire .tile span {
+    left: 9px;
+    bottom: 32px;
+    font-size: 0.72rem;
+  }
+  .inspire .tile > img {
+    height: 150px;
+  }
+  .jwrap {
+    padding-top: 11px;
+  }
+  .chapterNav {
+    justify-content: space-between;
+    gap: 3px;
+    padding-bottom: 8px;
+  }
+  .chapter span {
+    display: none;
+  }
+  .chapter.current span {
+    display: block;
+    font-size: 0.78rem;
+  }
+  .chapter b {
+    width: 24px;
+    height: 24px;
+  }
+  .jbtn.chapter {
+    gap: 3px;
+    min-height: 34px;
+  }
+  .destinationGrid,
+  .dateLayout {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .destinationGrid .worldStage {
+    min-height: 210px;
+    height: 230px;
+  }
+  .chapterBody {
+    padding-top: 20px;
+  }
+  .placePanel,
+  .calendar,
+  .partyPanel,
+  .dateSummary,
+  .stayPanel {
+    padding: 14px;
+  }
+  .searchResults {
+    max-height: 180px;
+  }
+  .chapterFoot {
+    padding: 10px 0 max(10px, env(safe-area-inset-bottom));
+    background: var(--warm);
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+  }
+  .choiceGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .choice {
+    padding: 12px;
+    gap: 5px;
+  }
+  .choice .clay {
+    width: 50px;
+    height: 50px;
+  }
+  .interestGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  .jbtn.interest {
+    padding: 7px;
+  }
+  .jbtn.interest .clay {
+    width: 32px;
+    height: 32px;
+  }
+  .jheading p {
+    font-size: 0.96rem;
+  }
+  .previewCover {
+    gap: 0;
+  }
+  .previewCover > img {
+    height: 150px;
+  }
+  .previewCover > div {
+    padding: 12px;
+  }
+  .reviewRow {
+    flex-wrap: wrap;
+  }
+  .decisionBar {
+    gap: 5px;
+  }
+  .jbtn.decision {
+    padding: 8px 11px;
+  }
+  .jwrap {
+    padding-bottom: 18px;
+  }
+  .worldFlight {
+    width: 53px;
+  }
+  .headRight {
+    gap: 9px;
+  }
+  .head .small {
+    font-size: 0.85rem;
+  }
+  .jwrap .hint {
+    font-size: 0.79rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.permanentDeck {
+  max-width: 440px;
+  margin: 2rem auto;
+}
+.permanentDeck .tools,
+.discoveryFilters {
+  margin: 1rem 0;
+}
+.travelCover {
+  position: relative;
+  isolation: isolate;
+  min-height: 205px;
+  display: flex;
+  align-items: flex-end;
+  color: white;
+  background: var(--midnight);
+  border-radius: 24px;
+  overflow: hidden;
+  margin: 1rem 0 2rem;
+}
+.travelCover img,
+.travelCover:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.travelCover:after {
+  content: '';
+  background: linear-gradient(90deg, #26132ee8, transparent);
+  z-index: -1;
+}
+.travelCover > div {
+  padding: 2rem;
+}
+.travelCover h2,
+.travelCover p {
+  color: white;
+  margin: 0.25em 0;
+}
+
+.dayPhoto {
+  width: min(100%, 380px);
+  height: 125px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin: 0.75rem 0;
+}
+.worldFlight {
+  z-index: 1;
+}
+.globeControls {
+  z-index: 2;
+}
