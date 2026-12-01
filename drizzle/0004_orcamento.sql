@@ -1,0 +1,1 @@
+ALTER TABLE trips ADD COLUMN budget_settings TEXT NOT NULL DEFAULT '{}';
